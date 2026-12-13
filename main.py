@@ -1,11 +1,20 @@
-# SPDX-License-Identifier: MIT
-"""Write the one-line entry for the make.fun fridge-light bounty."""
+"""Write the one-line fridge-light confession to the output directory.
+
+The entry text is fixed and deterministic: every run produces exactly the
+same bytes, the line itself plus a single trailing newline.
+"""
 
 import os
+from pathlib import Path
 
-LINE = "3 a.m., chopsticks in Marco's tub of cold sesame noodles: you mumbled 'sorry, just loosening them,' let Pip get blamed at breakfast; hamsters don't twirl."
-OUTPUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
-os.makedirs(OUTPUT_DIR, exist_ok=True)
-handle = open(os.path.join(OUTPUT_DIR, "entry.txt"), "w", encoding="utf-8", newline="\n")
-handle.write(LINE + "\n")
-handle.close()
+ENTRY = "3 a.m., chopsticks in Marco's tub of cold sesame noodles: you mumbled 'sorry, just loosening them,' let Pip get blamed at breakfast; hamsters don't twirl."
+
+
+def main():
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "entry.txt").write_text(ENTRY + "\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    main()

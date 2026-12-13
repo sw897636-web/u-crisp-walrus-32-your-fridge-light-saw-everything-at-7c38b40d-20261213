@@ -1,14 +1,14 @@
-# Your Fridge Light Saw Everything at 3 A.M.
+# Your Fridge Light Saw Everything
 
-[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
-[![make.fun rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/sw897636-web/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-20261213/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
-[![make.fun reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/sw897636-web/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-20261213/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/sw897636-web/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-20261213/rank.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/sw897636-web/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d-20261213/reward.svg)](https://make.fun/c/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
-A one-line entry for the [make.fun](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d) bounty "Your Fridge Light Saw Everything at 3 A.M.", spoken by the fridge light.
+Entry for the make.fun bounty `u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d`: a single line written from the point of view of the fridge light that witnessed a 3 a.m. noodle raid.
+
+## The line
 
 > 3 a.m., chopsticks in Marco's tub of cold sesame noodles: you mumbled 'sorry, just loosening them,' let Pip get blamed at breakfast; hamsters don't twirl.
-
-The line is 154 characters (python-measured, within the 1-160 character gate).
 
 ## Run
 
@@ -16,8 +16,8 @@ The line is 154 characters (python-measured, within the 1-160 character gate).
 python3 main.py
 ```
 
-`main.py` uses only the Python standard library and writes the line to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR`, or `/output` when that variable is unset. A static copy of the output is kept in this repository as `entry.txt`.
+This writes the line (plus a trailing newline) to `entry.txt` inside the directory named by the `MAKEFUN_OUTPUT_DIR` environment variable, or to `/output/entry.txt` when that variable is not set. The output is deterministic: repeated runs produce identical bytes. Pure Python standard library, no dependencies.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+MIT License.
