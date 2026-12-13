@@ -6,9 +6,9 @@
 
 A one-line entry for the [make.fun](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d) bounty "Your Fridge Light Saw Everything at 3 A.M.", spoken by the fridge light.
 
-> 3 a.m., cold sesame noodles from the tub: you mumbled 'just loosening them,' Pip gets blamed at breakfast; I lit each bite; hamsters don't own chopsticks.
+> 3 a.m., Marco's foil-wrapped cold pork: you mumbled 'he never counts the slices,' let Rosa blame him at breakfast; I've lit that shrug since you were nine.
 
-The line is 154 characters (python-measured, within the 1-160 character gate).
+The line is 155 characters (python-measured, within the 1-160 character gate).
 
 ## Run
 
